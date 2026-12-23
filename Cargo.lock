@@ -350,8 +350,8 @@ checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
 name = "jian-ops-schema"
-version = "0.0.1"
-source = "git+https://github.com/ZSeven-W/openpencil.git?rev=e6c9bcef45c5b48b38f42824d56b5513178e1a0b#e6c9bcef45c5b48b38f42824d56b5513178e1a0b"
+version = "0.2.0"
+source = "git+https://github.com/ZSeven-W/openpencil.git?rev=d962a24f41fd697b7dd40db6e7d7400e3fd15e22#d962a24f41fd697b7dd40db6e7d7400e3fd15e22"
 dependencies = [
  "base64",
  "schemars",
@@ -487,8 +487,8 @@ checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
 name = "op-figma"
-version = "0.8.5"
-source = "git+https://github.com/ZSeven-W/openpencil.git?rev=e6c9bcef45c5b48b38f42824d56b5513178e1a0b#e6c9bcef45c5b48b38f42824d56b5513178e1a0b"
+version = "0.10.1"
+source = "git+https://github.com/ZSeven-W/openpencil.git?rev=d962a24f41fd697b7dd40db6e7d7400e3fd15e22#d962a24f41fd697b7dd40db6e7d7400e3fd15e22"
 dependencies = [
  "base64",
  "flate2",
@@ -551,9 +551,9 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "ruzstd"
-version = "0.7.3"
+version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fad02996bfc73da3e301efe90b1837be9ed8f4a462b6ed410aa35d00381de89f"
+checksum = "69e4ce4a039f42bf25920b95667e4d789e98749ab11bbb8d2c2936f788421bb5"
 dependencies = [
  "twox-hash",
 ]
@@ -731,12 +731,6 @@ name = "spin"
 version = "0.9.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3763264f6b73151db08c50ff20d7d8a0b8796e021cdea7ceedad07b80155fa0e"
-
-[[package]]
-name = "static_assertions"
-version = "1.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f"
 
 [[package]]
 name = "syn"
@@ -951,13 +945,9 @@ dependencies = [
 
 [[package]]
 name = "twox-hash"
-version = "1.6.3"
+version = "2.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "97fee6b57c6a41524a810daee9286c02d7752c4253064d0b05472833a438f675"
-dependencies = [
- "cfg-if",
- "static_assertions",
-]
+checksum = "86a801b3cea342a06d468c8710662aa29e5e05e4f5c0d62f00bbb7f2ad7941c2"
 
 [[package]]
 name = "unicode-ident"
