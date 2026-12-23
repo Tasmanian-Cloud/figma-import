@@ -19,7 +19,7 @@ path = "src/main.rs"
 # Real Kiwi-binary .fig parser — vendored upstream, not reimplemented here.
 # Pinned to a specific commit (not a floating branch) so this service's
 # parsing behaviour doesn't silently drift when upstream changes op-figma.
-op-figma = { git = "https://github.com/ZSeven-W/openpencil.git", rev = "e6c9bcef45c5b48b38f42824d56b5513178e1a0b", package = "op-figma" }
+op-figma = { git = "https://github.com/ZSeven-W/openpencil.git", tag = "v0.10.1", package = "op-figma" }
 
 axum = { version = "0.8", features = ["multipart"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
